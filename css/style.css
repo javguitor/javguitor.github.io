@@ -575,3 +575,7 @@ footer nav {
     break-inside: avoid;
   }
 }
+
+.dl {
+  margin-top: 26px;
+}
