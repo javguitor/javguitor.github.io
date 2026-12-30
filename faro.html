@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Faro · Javier Guisado Torres</title>
+    <meta
+      name="description"
+      content="Faro: dirige tus agentes de código desde un solo sitio, por voz o por escrito."
+    />
+    <meta name="theme-color" content="#0f1621" />
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <noscript
+      ><style>
+        .lg {
+          display: none;
+        }
+      </style></noscript
+    >
+  </head>
+  <body>
+    <div class="w">
+      <header>
+        <div><b>Javier Guisado Torres</b><small>Software Engineering Team Lead</small></div>
+        <div class="lg">
+          <button data-l="es" aria-label="Español">ES</button
+          ><button data-l="en" aria-label="English">EN</button>
+        </div>
+        <a class="btn" href="mailto:javguitor@gmail.com"
+          ><span lang="es">Escríbeme</span><span lang="en">Email me</span></a
+        >
+      </header>
+      <main>
+        <a class="back" href="index.html"
+          ><span lang="es">Volver al CV</span><span lang="en">Back to the CV</span></a
+        >
+        <section class="fh">
+          <h1>
+            <span lang="es">Faro: mis agentes de IA, en un solo sitio.</span
+            ><span lang="en">Faro: all my AI agents in one place.</span>
+          </h1>
+          <p class="lead">
+            <span lang="es"
+              >Cuando varios agentes programan a la vez, lo difícil es saber cuál te necesita. Faro lo pone
+              delante y te deja contestar desde el ordenador, el móvil o el reloj.</span
+            ><span lang="en"
+              >When several agents code at once, the hard part is knowing which one needs you. Faro puts it
+              first and lets you answer from your computer, phone or watch.</span
+            >
+          </p>
+        </section>
+        <figure class="shot">
+          <a href="img/faro/tareas.webp" class="sh"
+            ><img
+              src="img/faro/tareas.webp"
+              width="1920"
+              height="1500"
+              loading="lazy"
+              alt="Tareas de Faro: dos dependen de ti y otras siguen en marcha"
+              data-alt-en="Faro tasks: two depend on you and others are in progress"
+          /></a>
+          <figcaption>
+            <span lang="es">Capturas de la aplicación real con datos de ejemplo.</span
+            ><span lang="en"
+              >Screenshots of the real application with sample data. The interface is in Spanish.</span
+            >
+          </figcaption>
+        </figure>
+        <section class="ft">
+          <div>
+            <h2><span lang="es">Decidir en segundos</span><span lang="en">Decide in seconds</span></h2>
+            <p>
+              <span lang="es"
+                >Cada pregunta llega con su contexto: qué se decide, qué riesgo tiene y qué hará el agente si
+                no contestas.</span
+              ><span lang="en"
+                >Each question arrives with its context: what is being decided, the risk, and what the agent
+                will do if you do not answer.</span
+              >
+            </p>
+          </div>
+          <a href="img/faro/pregunta.webp" class="sh ph1"
+            ><img
+              src="img/faro/pregunta.webp"
+              width="780"
+              height="1560"
+              loading="lazy"
+              alt="Pregunta de un agente con su riesgo y dos opciones"
+              data-alt-en="An agent question with its risk and two options"
+          /></a>
+        </section>
+        <section class="ft rev wide">
+          <div>
+            <h2>
+              <span lang="es">Del encargo a la mezcla</span><span lang="en">From request to merge</span>
+            </h2>
+            <p>
+              <span lang="es"
+                >Un orquestador reparte las tareas entre agentes, las pasa por rondas de revisión y las
+                mezcla.</span
+              ><span lang="en"
+                >An orchestrator hands tasks to agents, takes them through review rounds and merges
+                them.</span
+              >
+            </p>
+            <p>
+              <span lang="es">Se ve qué está en cola, qué se revisa y qué ha terminado.</span
+              ><span lang="en">You can see what is queued, under review and finished.</span>
+            </p>
+          </div>
+          <a href="img/faro/orquesta.webp" class="sh"
+            ><img
+              src="img/faro/orquesta.webp"
+              width="1920"
+              height="1290"
+              loading="lazy"
+              alt="Orquestador con tareas en revisión, en cola y mezcladas"
+              data-alt-en="Orchestrator with tasks under review, queued and merged"
+          /></a>
+        </section>
+        <section class="ft">
+          <div>
+            <h2><span lang="es">Agentes con un oficio</span><span lang="en">Agents with a trade</span></h2>
+            <p>
+              <span lang="es"
+                >Uno explora el código, otro busca los puntos débiles de un plan y otro revisa los cambios.
+                Todos dicen antes qué pueden tocar.</span
+              ><span lang="en"
+                >One explores the code, one looks for weak points in a plan and another reviews changes. Each
+                states up front what it may touch.</span
+              >
+            </p>
+          </div>
+          <a href="img/faro/agentes.webp" class="sh ph1"
+            ><img
+              src="img/faro/agentes.webp"
+              width="780"
+              height="1560"
+              loading="lazy"
+              alt="Encargos a los agentes Crítico y Explorador"
+              data-alt-en="Requests to the Critic and Explorer agents"
+          /></a>
+        </section>
+        <h2 class="s"><span lang="es">Cómo está hecho</span><span lang="en">How it is built</span></h2>
+        <section class="g">
+          <article class="c c12 cr">
+            <dl class="st">
+              <dt><span lang="es">Servidor</span><span lang="en">Server</span></dt>
+              <dd>
+                <span lang="es">Python, solo con la biblioteca estándar</span
+                ><span lang="en">Python, standard library only</span>
+              </dd>
+              <dt>Web</dt>
+              <dd>
+                <span lang="es">PWA en JavaScript, sin framework</span
+                ><span lang="en">PWA in JavaScript, no framework</span>
+              </dd>
+              <dt><span lang="es">Dispositivos</span><span lang="en">Devices</span></dt>
+              <dd>
+                <span lang="es">App de Android en Kotlin y app para el reloj</span
+                ><span lang="en">Android app in Kotlin and a watch app</span>
+              </dd>
+              <dt><span lang="es">Agentes</span><span lang="en">Agents</span></dt>
+              <dd>Claude Code, Codex, OpenCode, Pi</dd>
+            </dl>
+          </article>
+        </section>
+      </main>
+      <footer>
+        <h2><span lang="es">¿Hablamos?</span><span lang="en">Shall we talk?</span></h2>
+        <a class="btn" href="mailto:javguitor@gmail.com">javguitor@gmail.com</a>
+        <nav>
+          <a href="index.html"><span lang="es">Volver al CV</span><span lang="en">Back to the CV</span></a
+          ><a href="https://es.linkedin.com/in/javier-guisado-torres-436698b8">LinkedIn</a>
+        </nav>
+      </footer>
+    </div>
+    <script src="js/lang.js"></script>
+  </body>
+</html>
